@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taffy92 Zero-Backend Micro-Tool Suite — Privacy-First Browser Web Apps</title>
+  <meta name="description" content="Privacy-first, 100% browser-local web tools with zero server upload: CardCraft Studio, InvoiceCraft Studio, PantryGuard Desk, and AdditiveAtlas." />
+  <style>
+    :root { --bg:#0b1120; --card:#111b2e; --border:#24324d; --ink:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Inter","PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:48px 20px 72px; }
+    .pill { display:inline-block; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:5px 12px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); border:1px solid rgba(56,189,248,.3); }
+    h1 { font-size:clamp(2rem,4vw,3rem); margin:14px 0 12px; letter-spacing:-.02em; }
+    .lead { max-width:700px; color:var(--muted); font-size:1.05rem; margin:0 0 36px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s ease,transform .15s ease; }
+    .card:hover { border-color:var(--accent); transform:translateY(-2px); }
+    .tag { font-size:.74rem; font-weight:700; color:#34d399; text-transform:uppercase; letter-spacing:.05em; }
+    .card h2 { margin:0; font-size:1.25rem; }
+    .card p { margin:0; color:var(--muted); font-size:.92rem; flex:1; }
+    .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:8px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:9px; font-size:.86rem; font-weight:600; text-decoration:none; }
+    .btn-main { background:var(--accent); color:#0b1120; }
+    .btn-ghost { border:1px solid var(--border); color:var(--ink); }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:.86rem; }
+    footer a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="pill">100% Browser-Local · Zero Cloud Upload · Open Web</span>
+    <h1>Zero-Backend Micro-Tool Suite</h1>
+    <p class="lead">
+      Fast, privacy-first browser applications built for creators, freelancers, and families.
+      Every calculation, PDF render, and cryptographic signature runs locally in your browser.
+    </p>
+
+    <section class="grid">
+      <article class="card">
+        <span class="tag">Creators &amp; Indie Makers</span>
+        <h2>CardCraft Studio</h2>
+        <p>Turn Markdown notes, code blocks, and screenshots into 4K Xiaohongshu 3:4 cards, LinkedIn 4:5 multi-page PDF carousels, and X / Product Hunt 16:9 launch graphics.</p>
+        <div class="links">
+          <a class="btn btn-main" href="https://taffy92.github.io/cardcraft-studio/">Launch App ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Taffy92/cardcraft-studio">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Freelancers &amp; Agencies</span>
+        <h2>InvoiceCraft Studio</h2>
+        <p>Create bilingual (English / 中文) freelance invoices, quotations, and receipts across 8 currencies as instant A4 PDF downloads with local history and Payment QR embedding.</p>
+        <div class="links">
+          <a class="btn btn-main" href="https://taffy92.github.io/invoicecraft-studio/">Launch App ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Taffy92/invoicecraft-studio">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Open Agentic Web · MVP 0.3</span>
+        <h2>PantryGuard Desk</h2>
+        <p>Privacy-first food allergen, additive, and live U.S. FDA recall desk with browser-local <code>sly_data</code> vault, ECDSA P-256 tamper-evident dossiers, and 12-check MVP 0.3 self-auditor.</p>
+        <div class="links">
+          <a class="btn btn-main" href="https://taffy92.github.io/pantryguard-desk/">Launch App ↗</a>
+          <a class="btn btn-ghost" href="https://devpost.com/software/pantryguard-desk">Devpost</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Open Agentic Web Peer Oracle</span>
+        <h2>AdditiveAtlas</h2>
+        <p>Independent SHA-256 pinned food additive regulatory oracle comparing EU/EFSA, U.S./FDA, California AB 418/Prop 65, and WHO/JECFA across 28 regulated additives.</p>
+        <div class="links">
+          <a class="btn btn-main" href="https://taffy92.github.io/additive-atlas/">Launch App ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Taffy92/additive-atlas">GitHub</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Built &amp; maintained by <a href="https://github.com/Taffy92">Taffy92</a> · All tools run 100% locally in standard web browsers.
+    </footer>
+  </main>
+</body>
+</html>
